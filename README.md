@@ -2,11 +2,21 @@
 
 中国文学经典场景的暗调厚涂叙事插画。
 
-[简体中文](README.zh-CN.md)
+[简体中文](README.zh-CN.md) · English
 
-![Collection preview](./incoming/01%20%E8%8D%89%E8%88%B9%E5%80%9F%E7%AE%AD.png)
+[Live gallery](https://four-classics-illustrations.xiaosang.cc/) · [Source repository](https://github.com/holynova/four-classics-illustrations)
 
-This repository contains 10 artworks. The site provides responsive image cards, collection filters, batched loading, a keyboard/touch lightbox, and on-demand downloads. Originals stay in `incoming/`; Sharp generates AVIF, WebP, and JPEG thumbnails and detail renditions during the build.
+![四大名著叙事插画 live gallery preview](./assets/readme-preview.png)
+
+## Open on your phone
+
+Scan the QR code to visit the live gallery.
+
+![QR code for 四大名著叙事插画](./assets/qr.png)
+
+## What's inside
+
+This collection contains 10 artworks. Ten dark-toned, richly painted narrative illustrations of scenes from classic Chinese literature. The responsive gallery includes filters, batched loading, a keyboard and touch friendly lightbox, and on-demand downloads. Original images are stored in `incoming/`; Sharp generates AVIF, WebP, and JPEG thumbnails and detail renditions during the build.
 
 ## Run locally
 
@@ -16,6 +26,8 @@ pnpm run build
 pnpm run preview
 ```
 
-After updating images, edit `content/images.yml`, then run `pnpm run ingest` and `pnpm run validate`. `public/media/` and `src/data/` are generated. This repository has no automatic hosting or portfolio registration.
+After changing the collection, update `content/images.yml`, then run `pnpm run ingest` and `pnpm run validate`. `public/media/` and `src/data/` are generated build inputs and outputs; do not edit them by hand.
 
-The gallery code is adapted from the [MIT-licensed Image Gallery Template](https://github.com/holynova/image-gallery-template); that license applies only to the reused code. Artwork is not licensed for reuse. Please get permission from the rights holder before redistribution.
+## License
+
+The gallery code is adapted from the [MIT-licensed Image Gallery Template](https://github.com/holynova/image-gallery-template); that license applies only to the reused code. The artwork is not licensed for reuse. Please obtain permission from the rights holder before copying or redistributing it.
