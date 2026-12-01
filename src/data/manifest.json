@@ -1,0 +1,1202 @@
+{
+  "version": 1,
+  "generatedBy": "image-gallery-template",
+  "processingSignature": "{\"pipeline\":1,\"widths\":{\"thumb\":[480,768],\"detail\":[960,1440,1920,2560]},\"quality\":{\"avif\":55,\"webp\":78,\"jpeg\":84}}",
+  "collections": [
+    "works"
+  ],
+  "images": [
+    {
+      "id": "image-01-草船借箭",
+      "slug": "01-草船借箭",
+      "source": "01 草船借箭.png",
+      "sourceHash": "ae0475664706a2c746a93b532bef1ac2f7833d420c78bb2497893af1d8f19d54",
+      "width": 938,
+      "height": 1676,
+      "format": "png",
+      "collection": "works",
+      "alt": "四大名著叙事插画系列作品：草船借箭",
+      "caption": "草船借箭",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAA5ACADASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAwIBBAX/xAAWAQEBAQAAAAAAAAAAAAAAAAABAAL/2gAMAwEAAhADEAAAAfKujxrSXGQ3IlKmY8BSeg6R41iEtRiv/8QAHRAAAgIDAAMAAAAAAAAAAAAAAAECERIhMSIyQv/aAAgBAQABBQLZ7DhoytLpoxoj2TTVDXhwS3iQKNWnUl3JiFRGDaVRVkXGl36Qz//EABgRAAIDAAAAAAAAAAAAAAAAAAARARAg/9oACAEDAQE/ASVbx//EABURAQEAAAAAAAAAAAAAAAAAACAR/9oACAECAQE/ARB//8QAHBAAAgEFAQAAAAAAAAAAAAAAEBEBACAhMVFB/9oACAEBAAY/Agwlq3FJZDitVAXRFuR2R67f/8QAIBABAAICAgEFAAAAAAAAAAAAAQARITFBURBhcYGhwf/aAAgBAQABPyETSXLBqnruIUNni50FLxDZll3v9jbRXzG2nInEXpPEwdO5LupeF1illN+XcxXCS2hxEN3MKjgWImEYnsJqiJhS7biXE0wgSZ2oZ6GAzr9PP2ZtP//aAAwDAQACAAMAAAAQ7Sz0VauC/8QAGBEAAwEBAAAAAAAAAAAAAAAAAAERITH/2gAIAQMBAT8QEbUNaNUVLTvDhYf/xAAZEQEBAAMBAAAAAAAAAAAAAAABABEhMUH/2gAIAQIBAT8QhfYckanB1c7dkzf/xAAjEAEAAgICAQMFAAAAAAAAAAABABEhMUFRcWGB0RChscHh/9oACAEBAAE/ECUZOOoLUH2NeHUciByckCLFZwir38ykt1zWz1mahRhdUnMF22iihaibU595yeTJlJANqYe5Yr7oaNVFuHfiAMAi1YC+pVc0swQBPJGHA1mWGAPlEqx7yvrpk5zqFwDzc0GzbEAod8j8SpA3VUQW0tZeIDFPr1uNXi0wf2AtVL1FLQJs+U/BH9vpds//2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 858,
+              "src": "/media/01-草船借箭/thumb-480.avif",
+              "format": "avif",
+              "bytes": 47881
+            },
+            {
+              "width": 768,
+              "height": 1372,
+              "src": "/media/01-草船借箭/thumb-768.avif",
+              "format": "avif",
+              "bytes": 101762
+            },
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/01-草船借箭/thumb-938.avif",
+              "format": "avif",
+              "bytes": 136890
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 858,
+              "src": "/media/01-草船借箭/thumb-480.webp",
+              "format": "webp",
+              "bytes": 70432
+            },
+            {
+              "width": 768,
+              "height": 1372,
+              "src": "/media/01-草船借箭/thumb-768.webp",
+              "format": "webp",
+              "bytes": 146998
+            },
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/01-草船借箭/thumb-938.webp",
+              "format": "webp",
+              "bytes": 195700
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 858,
+              "src": "/media/01-草船借箭/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 86325
+            },
+            {
+              "width": 768,
+              "height": 1372,
+              "src": "/media/01-草船借箭/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 197331
+            },
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/01-草船借箭/thumb-938.jpg",
+              "format": "jpeg",
+              "bytes": 275812
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/01-草船借箭/detail-938.avif",
+              "format": "avif",
+              "bytes": 136890
+            }
+          ],
+          "webp": [
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/01-草船借箭/detail-938.webp",
+              "format": "webp",
+              "bytes": 195700
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/01-草船借箭/detail-938.jpg",
+              "format": "jpeg",
+              "bytes": 275812
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-02-长坂坡救阿斗",
+      "slug": "02-长坂坡救阿斗",
+      "source": "02 长坂坡救阿斗.png",
+      "sourceHash": "cb18b527b3849cb216cae3b6008979ad3612c3dfe399a13e4ac51869641d506d",
+      "width": 941,
+      "height": 1672,
+      "format": "png",
+      "collection": "works",
+      "alt": "四大名著叙事插画系列作品：长坂坡救阿斗",
+      "caption": "长坂坡救阿斗",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAA5ACADASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAgMEAQUA/8QAFwEBAQEBAAAAAAAAAAAAAAAAAQACA//aAAwDAQACEAMQAAAB5rBXjp4CxzfPoCTVPrJOpzxpmdsGyFwvdvh//8QAIBAAAwACAgEFAAAAAAAAAAAAAAECERIDITEQIjJCQ//aAAgBAQABBQJPA9aML0ay2sH1yN+3OpIuOGdpytiPPFWr5Rkw9GUlY5FsiUK8PpzPH3qh/Jn5R4//xAAaEQACAgMAAAAAAAAAAAAAAAABEAACESEx/9oACAEDAQE/ARY8mmVlf//EABcRAAMBAAAAAAAAAAAAAAAAAAEQESD/2gAIAQIBAT8BmAov/8QAIRAAAgIBAgcAAAAAAAAAAAAAAAEQITECERIgMlFhgZH/2gAIAQEABj8COzMxS5G1kaeYybstlDMRUV7ji+Fnge3UjfUWoU//xAAgEAEAAgICAwADAAAAAAAAAAABABEhMVFhQXGBEJHB/9oACAEBAAE/IX+Ih3BPDR9RKllYcRdol2hQqhhIAQ+ZPecTzNnctQQ8zX9S5oIMv3YL+nbCrem64lLxfXUJYNpAI4fsIMg2pwGBiFTToQLtzQNwJtTAXFbF/wBmHRNnr8BOif/aAAwDAQACAAMAAAAQPO51C7P9/8QAFxEBAQEBAAAAAAAAAAAAAAAAAQARYf/aAAgBAwEBPxARo0nXJ5aMGYgX/8QAFxEBAQEBAAAAAAAAAAAAAAAAAQARMf/aAAgBAgEBPxBC7GwTpycTFb//xAAjEAEAAgICAgICAwAAAAAAAAABABEhMVFhQXGBkaHwELHR/9oACAEBAAE/ELYS9gvUzOjqzfUQs9mEsVefxDdYP6Y/RR+ZSEaGs+eyZUbszAhpopxfFeY7EuBNl1KDYXUDr6IDTDD1fFcSkoU2Dz4mNqW1s37iu6GkuvV6g1CzFRdGq8sCZEW7NH1/cVjgvZhOljU64KlQAqU8vMFmBUfuYg2DUO4pgSi5F8sUL3N8svjB6TJDA/1AncKXm3O/zGgWVu94+J+Um3oTV7/if//Z",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 853,
+              "src": "/media/02-长坂坡救阿斗/thumb-480.avif",
+              "format": "avif",
+              "bytes": 53613
+            },
+            {
+              "width": 768,
+              "height": 1365,
+              "src": "/media/02-长坂坡救阿斗/thumb-768.avif",
+              "format": "avif",
+              "bytes": 116870
+            },
+            {
+              "width": 941,
+              "height": 1672,
+              "src": "/media/02-长坂坡救阿斗/thumb-941.avif",
+              "format": "avif",
+              "bytes": 156245
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 853,
+              "src": "/media/02-长坂坡救阿斗/thumb-480.webp",
+              "format": "webp",
+              "bytes": 80134
+            },
+            {
+              "width": 768,
+              "height": 1365,
+              "src": "/media/02-长坂坡救阿斗/thumb-768.webp",
+              "format": "webp",
+              "bytes": 167502
+            },
+            {
+              "width": 941,
+              "height": 1672,
+              "src": "/media/02-长坂坡救阿斗/thumb-941.webp",
+              "format": "webp",
+              "bytes": 224086
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 853,
+              "src": "/media/02-长坂坡救阿斗/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 93935
+            },
+            {
+              "width": 768,
+              "height": 1365,
+              "src": "/media/02-长坂坡救阿斗/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 216005
+            },
+            {
+              "width": 941,
+              "height": 1672,
+              "src": "/media/02-长坂坡救阿斗/thumb-941.jpg",
+              "format": "jpeg",
+              "bytes": 302908
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 941,
+              "height": 1672,
+              "src": "/media/02-长坂坡救阿斗/detail-941.avif",
+              "format": "avif",
+              "bytes": 156245
+            }
+          ],
+          "webp": [
+            {
+              "width": 941,
+              "height": 1672,
+              "src": "/media/02-长坂坡救阿斗/detail-941.webp",
+              "format": "webp",
+              "bytes": 224086
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 941,
+              "height": 1672,
+              "src": "/media/02-长坂坡救阿斗/detail-941.jpg",
+              "format": "jpeg",
+              "bytes": 302908
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-03-大闹天宫",
+      "slug": "03-大闹天宫",
+      "source": "03 大闹天宫.png",
+      "sourceHash": "1ad7e410ae6c8d248b0158b045cd37b6cfb2c81223a3faddf0d418100666dde9",
+      "width": 938,
+      "height": 1676,
+      "format": "png",
+      "collection": "works",
+      "alt": "四大名著叙事插画系列作品：大闹天宫",
+      "caption": "大闹天宫",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAA5ACADASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAgABBAMF/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAEC/9oADAMBAAIQAxAAAAHzSjncnSkLuoSDWzoMcHUpPHtOY1ean//EAB4QAAIDAQACAwAAAAAAAAAAAAABAhEhEgMxEDNB/9oACAEBAAEFAlVLRnOZIo9r0VQpC1KGqOfqbTs8mErUYGDp+NwUocxSO1z3Hl0P4iS+s//EABYRAQEBAAAAAAAAAAAAAAAAAAEAIP/aAAgBAwEBPwF23//EABYRAAMAAAAAAAAAAAAAAAAAAAABIP/aAAgBAgEBPwG0f//EAB4QAAICAgMBAQAAAAAAAAAAAAARASEQMRIgUXGh/9oACAEBAAY/ArzZvrcMnPgyGRDovWEXv05MTc4RFT8K5Gv3r//EAB8QAQACAgMAAwEAAAAAAAAAAAEAESExQVFhEIGhkf/aAAgBAQABPyGCLYy9M8WPJORV0csaODLTmDPcxoW9s7KvqFrxEfR8jWXjuBsyqIfZj4lmrYowY2TNYNqDMJqFv7FhCqfyXS141EumBhRwAAYO5rCFLu4i7XbbUuBKuER0X5Hg5ewbmr8//9oADAMBAAIAAwAAABCEhuC51yf/xAAaEQEBAAIDAAAAAAAAAAAAAAABABAhETFR/9oACAEDAQE/EF15JuLTcYFbS//EABgRAQEBAQEAAAAAAAAAAAAAAAABESEQ/9oACAECAQE/EI1XW+WSOn//xAAdEAEAAgMBAQEBAAAAAAAAAAABABEhMUFxoWGB/9oACAEBAAE/EEb2FLK3NgOHSMQLDZCiLjov+HD9iBYMoswyjWA7yI5Ik009hdaJvXBsyLOWvYdR53ZVeVACVbT5KxiYZUHst0d1gVYZyY5HUyLHCvPnY/QWVBR8gQVuJt9i2S1AyK/YOUaVavAKovY5fcS6osbjnsChIHFg37dyyWMyc8gkQq00xoFBkWzbErEb/rLLJd0I4CKYpmjyavZ880ew0eM//9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 858,
+              "src": "/media/03-大闹天宫/thumb-480.avif",
+              "format": "avif",
+              "bytes": 57151
+            },
+            {
+              "width": 768,
+              "height": 1372,
+              "src": "/media/03-大闹天宫/thumb-768.avif",
+              "format": "avif",
+              "bytes": 122216
+            },
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/03-大闹天宫/thumb-938.avif",
+              "format": "avif",
+              "bytes": 165305
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 858,
+              "src": "/media/03-大闹天宫/thumb-480.webp",
+              "format": "webp",
+              "bytes": 83476
+            },
+            {
+              "width": 768,
+              "height": 1372,
+              "src": "/media/03-大闹天宫/thumb-768.webp",
+              "format": "webp",
+              "bytes": 178040
+            },
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/03-大闹天宫/thumb-938.webp",
+              "format": "webp",
+              "bytes": 236048
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 858,
+              "src": "/media/03-大闹天宫/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 98004
+            },
+            {
+              "width": 768,
+              "height": 1372,
+              "src": "/media/03-大闹天宫/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 224649
+            },
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/03-大闹天宫/thumb-938.jpg",
+              "format": "jpeg",
+              "bytes": 313362
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/03-大闹天宫/detail-938.avif",
+              "format": "avif",
+              "bytes": 165305
+            }
+          ],
+          "webp": [
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/03-大闹天宫/detail-938.webp",
+              "format": "webp",
+              "bytes": 236048
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/03-大闹天宫/detail-938.jpg",
+              "format": "jpeg",
+              "bytes": 313362
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-04-一调芭蕉扇",
+      "slug": "04-一调芭蕉扇",
+      "source": "04 一调芭蕉扇.png",
+      "sourceHash": "3bd3b0e98b2400de1dc8b2a34d28e986db3a98b1b05e5b07867dff21228a8eb7",
+      "width": 938,
+      "height": 1676,
+      "format": "png",
+      "collection": "works",
+      "alt": "四大名著叙事插画系列作品：一调芭蕉扇",
+      "caption": "一调芭蕉扇",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAA5ACADASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAQIDAAQF/8QAFwEBAQEBAAAAAAAAAAAAAAAAAQACA//aAAwDAQACEAMQAAAB86JplSjqMyGZDclAarCqWzvnO055Tef/xAAfEAABBAICAwAAAAAAAAAAAAABAAIQERIhIkExMkL/2gAIAQEAAQUC1VlAXHbxpnqiCt15g3A0KWTiPlpVXDm0GUERtoCPJYrPEddCP//EABkRAAEFAAAAAAAAAAAAAAAAAAABECBBYf/aAAgBAwEBPwGKaU3/xAAUEQEAAAAAAAAAAAAAAAAAAAAw/9oACAECAQE/AQ//xAAdEAABBAIDAAAAAAAAAAAAAAABABARISAiUWHB/9oACAEBAAY/AjL9MDFraldBpxpbLgPLBvHshRJOP//EACMQAQACAgIBAwUAAAAAAAAAAAEAESExQVFhEJHBcYGh4fH/2gAIAQEAAT8hK8kMHmLFLie35hjWIf4itpbeIOJHfcRuxAlVzqUsl9sc8FHBDHHvEgGYwEBgWsdFUdG4/AEaoG4r9SKOFRG23MftuYlbSniLtANkusfmUvG8blf0J9584+r/AP/aAAwDAQACAAMAAAAQP/5TVKaD/8QAGREBAQEBAQEAAAAAAAAAAAAAAQARMRAh/9oACAEDAQE/EPvoQMMNicFucv/EABoRAAICAwAAAAAAAAAAAAAAAAARASEQMUH/2gAIAQIBAT8Q0PDKJm6OiZ//xAAhEAEAAgICAgMBAQAAAAAAAAABABEhMUFRYYFxseGRwf/aAAgBAQABPxDICUh57MNIpoIxbMC/9XGpcLFHMa3dmqbYIaWyUPFQBgpu2L8BGeqdHx3LXajfaKVhMWa8EaZQ+ggaJc7ym9ExawQNvh6+IJQBkXMVC2wBkQyNDoNvP7Ngcl+vqFWZ3DHNjAwuJQDQBhsrqHuF7AYDiADF0M/2HFk6G/ceBh3l1+w48KxsY+oZylVW4bKl5AHwjnGqb+p38z//2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 858,
+              "src": "/media/04-一调芭蕉扇/thumb-480.avif",
+              "format": "avif",
+              "bytes": 57139
+            },
+            {
+              "width": 768,
+              "height": 1372,
+              "src": "/media/04-一调芭蕉扇/thumb-768.avif",
+              "format": "avif",
+              "bytes": 122959
+            },
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/04-一调芭蕉扇/thumb-938.avif",
+              "format": "avif",
+              "bytes": 165490
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 858,
+              "src": "/media/04-一调芭蕉扇/thumb-480.webp",
+              "format": "webp",
+              "bytes": 79884
+            },
+            {
+              "width": 768,
+              "height": 1372,
+              "src": "/media/04-一调芭蕉扇/thumb-768.webp",
+              "format": "webp",
+              "bytes": 170000
+            },
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/04-一调芭蕉扇/thumb-938.webp",
+              "format": "webp",
+              "bytes": 228458
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 858,
+              "src": "/media/04-一调芭蕉扇/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 95066
+            },
+            {
+              "width": 768,
+              "height": 1372,
+              "src": "/media/04-一调芭蕉扇/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 218872
+            },
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/04-一调芭蕉扇/thumb-938.jpg",
+              "format": "jpeg",
+              "bytes": 306352
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/04-一调芭蕉扇/detail-938.avif",
+              "format": "avif",
+              "bytes": 165490
+            }
+          ],
+          "webp": [
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/04-一调芭蕉扇/detail-938.webp",
+              "format": "webp",
+              "bytes": 228458
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/04-一调芭蕉扇/detail-938.jpg",
+              "format": "jpeg",
+              "bytes": 306352
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-05-鲁智深倒拔垂杨柳",
+      "slug": "05-鲁智深倒拔垂杨柳",
+      "source": "05 鲁智深倒拔垂杨柳.png",
+      "sourceHash": "b103fb5d0a3170b12bf8e8ad9b84a66e2d5d7a36cabfc92d191eabc65714c821",
+      "width": 938,
+      "height": 1676,
+      "format": "png",
+      "collection": "works",
+      "alt": "四大名著叙事插画系列作品：鲁智深倒拔垂杨柳",
+      "caption": "鲁智深倒拔垂杨柳",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAA5ACADASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAQIDAAQF/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQAC/9oADAMBAAIQAxAAAAHzCDjTKpRaI04WnRxUR0SoWpxBO7RUf//EAB8QAAEDBAMBAAAAAAAAAAAAAAEAAhEQISIxAxJBE//aAAgBAQABBQKjTd+yttN0cqDEubCmFZNMIS8BqtRm+9y2S4ZFsDj45QLQR8wsUTJ88p//xAAXEQADAQAAAAAAAAAAAAAAAAAAEBEg/9oACAEDAQE/AcVUp//EABYRAQEBAAAAAAAAAAAAAAAAAAARIP/aAAgBAgEBPwHUR//EAB4QAAICAgIDAAAAAAAAAAAAAAABECERMVFhICJB/9oACAEBAAY/Aiizhx2oUZ+HRxLVRo1RvEUesXNMzlLx/8QAIBABAAICAwACAwAAAAAAAAAAAQARITFBUXFhoRCB8P/aAAgBAQABPyFt1rRHqKQYTLMOSIvOJ/RxHtzcyU3U2+xtQfUB2XbRLjGEpGPuKMZ7uMYD4qK4SUj483BwuEYXwdynB9vDMFoO4D0G1lEmR6mNw3LdafcCXa+ajnaL06J+iAI6Q2nB+P/aAAwDAQACAAMAAAAQ+tc0enHj/8QAGxEBAQABBQAAAAAAAAAAAAAAAQAQESExQVH/2gAIAQMBAT8Ql6g3tPJUDxk//8QAGhEAAgIDAAAAAAAAAAAAAAAAAAEQMRFBUf/aAAgBAgEBPxAS2OjPYbVjg//EACEQAQACAgMAAQUAAAAAAAAAAAEAESExQVFhgRChseHw/9oACAEBAAE/EEmLfRKJaBV0QtJgXXN7/uorqAoDUVQNK1xEBrRlDH7Q1Qobdy1Jbo+sSkdK2niVFHhDeGEQVr0fPMFCqYa2/MoV05EUThPIVXlwWsFgyvyGCVW8cQTqnLVCqKjhy+y1Kg4G/iOMFSArB3GEdR9cygFcOULEUAW3S9Sxa4cteJ7CxWOjT2Vy5ynZEXUFAUHhBuNMAWfkfSP2obn/2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 858,
+              "src": "/media/05-鲁智深倒拔垂杨柳/thumb-480.avif",
+              "format": "avif",
+              "bytes": 61124
+            },
+            {
+              "width": 768,
+              "height": 1372,
+              "src": "/media/05-鲁智深倒拔垂杨柳/thumb-768.avif",
+              "format": "avif",
+              "bytes": 132767
+            },
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/05-鲁智深倒拔垂杨柳/thumb-938.avif",
+              "format": "avif",
+              "bytes": 177074
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 858,
+              "src": "/media/05-鲁智深倒拔垂杨柳/thumb-480.webp",
+              "format": "webp",
+              "bytes": 96792
+            },
+            {
+              "width": 768,
+              "height": 1372,
+              "src": "/media/05-鲁智深倒拔垂杨柳/thumb-768.webp",
+              "format": "webp",
+              "bytes": 206966
+            },
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/05-鲁智深倒拔垂杨柳/thumb-938.webp",
+              "format": "webp",
+              "bytes": 278618
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 858,
+              "src": "/media/05-鲁智深倒拔垂杨柳/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 109461
+            },
+            {
+              "width": 768,
+              "height": 1372,
+              "src": "/media/05-鲁智深倒拔垂杨柳/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 253818
+            },
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/05-鲁智深倒拔垂杨柳/thumb-938.jpg",
+              "format": "jpeg",
+              "bytes": 355058
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/05-鲁智深倒拔垂杨柳/detail-938.avif",
+              "format": "avif",
+              "bytes": 177074
+            }
+          ],
+          "webp": [
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/05-鲁智深倒拔垂杨柳/detail-938.webp",
+              "format": "webp",
+              "bytes": 278618
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/05-鲁智深倒拔垂杨柳/detail-938.jpg",
+              "format": "jpeg",
+              "bytes": 355058
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-06-风雪山神庙",
+      "slug": "06-风雪山神庙",
+      "source": "06 风雪山神庙.png",
+      "sourceHash": "639702f9572a5321bc658a0cf06235c2e39bc01d73ff5086157343a6241046c2",
+      "width": 938,
+      "height": 1676,
+      "format": "png",
+      "collection": "works",
+      "alt": "四大名著叙事插画系列作品：风雪山神庙",
+      "caption": "风雪山神庙",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAA5ACADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAQIAAwQF/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhADEAAAAeRGWWM4A0EErauckI+jNpXNZYpbIp//xAAgEAABAwQDAQEAAAAAAAAAAAABAAIRAxASMSIyQiFB/9oACAEBAAEFArkQoUSgBJt50SE7Q+r9cOO7QqnWTfNz1isEwAKpzLdv7eanX//EABQRAQAAAAAAAAAAAAAAAAAAADD/2gAIAQMBAT8BD//EABQRAQAAAAAAAAAAAAAAAAAAADD/2gAIAQIBAT8BD//EABwQAAICAgMAAAAAAAAAAAAAAAEhACAQERIwUf/aAAgBAQAGPwKwe6Cg6BOJ1hxOIAe1/8QAHxAAAgMAAgIDAAAAAAAAAAAAAAERITFBUXGREGGB/9oACAEBAAE/IRiUtCkV2O34IEnJbdGLLTiaJxBofok9i0edwynOTmNr2S2FC7bG1PiSdYFEJpO5FNokh016E8qLIzLRPY+s/qkJBQaT+DXwcPBgf//aAAwDAQACAAMAAAAQM4bWTAg5/8QAGREAAgMBAAAAAAAAAAAAAAAAAAEQESAh/9oACAEDAQE/EMcQmVH/xAAWEQADAAAAAAAAAAAAAAAAAAAQESD/2gAIAQIBAT8Qpj//xAAkEAEBAAICAQIHAQAAAAAAAAABEQAhMUFRYYEQcZGhscHh8P/aAAgBAQABPxAfZfo4pDvvGM9sDIlSdzgyMGynXWOrQDlUM1M5qj+ZMevQd5oCuTPGIAElgsL8jnBrhnGJJoGq4EQCb0uB0nynLqzLwZrXo4QiVDeO1QOjowTano0XJGpo3wOANSCRwTFt0XcxulOLQCVl3i2cJV4T3xiUTkmS1dXX9YtIacA+/GGMW9h48/G5/wA/Qz8LP//Z",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 858,
+              "src": "/media/06-风雪山神庙/thumb-480.avif",
+              "format": "avif",
+              "bytes": 51686
+            },
+            {
+              "width": 768,
+              "height": 1372,
+              "src": "/media/06-风雪山神庙/thumb-768.avif",
+              "format": "avif",
+              "bytes": 112931
+            },
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/06-风雪山神庙/thumb-938.avif",
+              "format": "avif",
+              "bytes": 153764
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 858,
+              "src": "/media/06-风雪山神庙/thumb-480.webp",
+              "format": "webp",
+              "bytes": 72294
+            },
+            {
+              "width": 768,
+              "height": 1372,
+              "src": "/media/06-风雪山神庙/thumb-768.webp",
+              "format": "webp",
+              "bytes": 157824
+            },
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/06-风雪山神庙/thumb-938.webp",
+              "format": "webp",
+              "bytes": 206520
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 858,
+              "src": "/media/06-风雪山神庙/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 86031
+            },
+            {
+              "width": 768,
+              "height": 1372,
+              "src": "/media/06-风雪山神庙/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 200637
+            },
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/06-风雪山神庙/thumb-938.jpg",
+              "format": "jpeg",
+              "bytes": 281729
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/06-风雪山神庙/detail-938.avif",
+              "format": "avif",
+              "bytes": 153764
+            }
+          ],
+          "webp": [
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/06-风雪山神庙/detail-938.webp",
+              "format": "webp",
+              "bytes": 206520
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/06-风雪山神庙/detail-938.jpg",
+              "format": "jpeg",
+              "bytes": 281729
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-07-黛玉葬花",
+      "slug": "07-黛玉葬花",
+      "source": "07 黛玉葬花.png",
+      "sourceHash": "5d33685e2cb66f9d2de9d127c464f5d6fc178158b9e78d510737c1e27386430b",
+      "width": 941,
+      "height": 1672,
+      "format": "png",
+      "collection": "works",
+      "alt": "四大名著叙事插画系列作品：黛玉葬花",
+      "caption": "黛玉葬花",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAA5ACADASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAQIDBAAF/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAEC/9oADAMBAAIQAxAAAAHx6AZtNWGkqMNVZgSP03l5KASyEYTQ/8QAHBAAAgIDAQEAAAAAAAAAAAAAAAECERIhMRBC/9oACAEBAAEFAiHXWSkowt10qiyjAkPxK1JYyVEMS9uW+PQuSoyEd84QId+Wf//EABYRAAMAAAAAAAAAAAAAAAAAAAARIP/aAAgBAwEBPwEd/wD/xAAUEQEAAAAAAAAAAAAAAAAAAAAw/9oACAECAQE/AQ//xAAfEAABBAICAwAAAAAAAAAAAAAAARARMSFhIFEiQXH/2gAIAQEABj8CLjZYvvfJCEaT4QVJ5NnLWbE7KMHTZh1b/8QAIBABAAICAQQDAAAAAAAAAAAAAQARIUExUWFxoYGRsf/aAAgBAQABPyFEgU5D0lyBNblYiMZQwLE7ym1GCWVMqV25NMcbgrGmIxlrcAAXbuAhb6jW70JewqJmlTdr1HTqLgKVTcTj+JsuXSDyXSLVhjETjHzLQdRj7ic4HxG1unFnLP0nNn//2gAMAwEAAgADAAAAEC78aHbhrv/EABgRAQEBAQEAAAAAAAAAAAAAAAEAETFB/9oACAEDAQE/EORiDb2DCYZcv//EABgRAQEAAwAAAAAAAAAAAAAAAAEAEBEh/9oACAECAQE/EJJdYexMF//EACEQAQACAgICAwEBAAAAAAAAAAEAESExQVFxgWGhscHw/9oACAEBAAE/EF6bL7Ny2rrIIsQUjxfkmCjDQJ0Q13EH8QOqNjccHXs5HxLFRRWzXRKCBq6GIYgF3A5Vr5eICLGaa8S8JjXJhthfupSUIIbBcnxcPmAcrrxDbrel/wCIilWYCN54gAJyG3p4ZYXUOkS1ssHSLeh0Oh3EgbFYWHpZUCPGFPphwRQSlAEKw37SsGUWUB8JLi947yB+XPuE/bD6M+9P/9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 853,
+              "src": "/media/07-黛玉葬花/thumb-480.avif",
+              "format": "avif",
+              "bytes": 56732
+            },
+            {
+              "width": 768,
+              "height": 1365,
+              "src": "/media/07-黛玉葬花/thumb-768.avif",
+              "format": "avif",
+              "bytes": 116794
+            },
+            {
+              "width": 941,
+              "height": 1672,
+              "src": "/media/07-黛玉葬花/thumb-941.avif",
+              "format": "avif",
+              "bytes": 156227
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 853,
+              "src": "/media/07-黛玉葬花/thumb-480.webp",
+              "format": "webp",
+              "bytes": 81258
+            },
+            {
+              "width": 768,
+              "height": 1365,
+              "src": "/media/07-黛玉葬花/thumb-768.webp",
+              "format": "webp",
+              "bytes": 166560
+            },
+            {
+              "width": 941,
+              "height": 1672,
+              "src": "/media/07-黛玉葬花/thumb-941.webp",
+              "format": "webp",
+              "bytes": 221158
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 853,
+              "src": "/media/07-黛玉葬花/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 96606
+            },
+            {
+              "width": 768,
+              "height": 1365,
+              "src": "/media/07-黛玉葬花/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 217105
+            },
+            {
+              "width": 941,
+              "height": 1672,
+              "src": "/media/07-黛玉葬花/thumb-941.jpg",
+              "format": "jpeg",
+              "bytes": 302154
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 941,
+              "height": 1672,
+              "src": "/media/07-黛玉葬花/detail-941.avif",
+              "format": "avif",
+              "bytes": 156227
+            }
+          ],
+          "webp": [
+            {
+              "width": 941,
+              "height": 1672,
+              "src": "/media/07-黛玉葬花/detail-941.webp",
+              "format": "webp",
+              "bytes": 221158
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 941,
+              "height": 1672,
+              "src": "/media/07-黛玉葬花/detail-941.jpg",
+              "format": "jpeg",
+              "bytes": 302154
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-08-元妃省亲",
+      "slug": "08-元妃省亲",
+      "source": "08 元妃省亲.png",
+      "sourceHash": "afb31da8c534dacbf2eb5769877d6c3c3aba492eb92ad16fb9293111646cecbe",
+      "width": 938,
+      "height": 1676,
+      "format": "png",
+      "collection": "works",
+      "alt": "四大名著叙事插画系列作品：元妃省亲",
+      "caption": "元妃省亲",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAA5ACADASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAwIBAAX/xAAWAQEBAQAAAAAAAAAAAAAAAAABAgD/2gAMAwEAAhADEAAAAfKyeG7U5o95E3pqaO1F1mg4TRTPFssf/8QAHhABAAIDAAIDAAAAAAAAAAAAAQIRACExEDIDQUL/2gAIAQEAAQUCzuBleUACx5E2yE1Rcsrc3DUDjon6BRELl1b+PeEqz6ty/D6PPz//xAAaEQACAgMAAAAAAAAAAAAAAAAAARARAjFB/9oACAEDAQE/ARYldFuGXH//xAAWEQADAAAAAAAAAAAAAAAAAAAAESD/2gAIAQIBAT8BHf8A/8QAHRAAAgICAwEAAAAAAAAAAAAAAAEQESExAkFhcf/aAAgBAQAGPwIwjJqV83CpCNGIqPZRk6L5CXZswqLKU8RR/8QAIBABAAIDAAICAwAAAAAAAAAAAQARITFBUaFhcRCRwf/aAAgBAQABPyH5u65GoiLRfgg6HSeoblG4f2TI7YxChNvmE+6ObzIAB31hTEAZTO2I1fCrIgMfbxFpCfI8gB9XE4s9hehGtzMAgwuVEtheYhRjTq5eZAfoIqs3OT1H8T+p/9oADAMBAAIAAwAAABAykXuCmD//xAAXEQEBAQEAAAAAAAAAAAAAAAABABEQ/9oACAEDAQE/ELRyE8WKSN0lJkt//8QAGBEAAwEBAAAAAAAAAAAAAAAAAAERITH/2gAIAQIBAT8QGG5g+F0XCaJH/8QAIhABAAICAgICAwEAAAAAAAAAAQARITFBUWFxgaGRscHw/9oACAEBAAE/ELKpeLdK9R2DBttthobrK/dEQtCaLaPxAHbbuGrXdZg2RUgLt563Hz6MNsSyBzXf1xL2pFUXoPcQmGqxoOsRxEzXYpX1lgEFvg0eY+ucHRAQBEoVfMIc0u2j/YyxgvNdQY2mIJr35gutNXrqPVBQFuKcy1HZXIfPPomfHegoDqpfISyoAcS0pCVkFgTRM12EsA7RG/mXScQsCaJl94n8z/A7n1WcvT9T/9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 858,
+              "src": "/media/08-元妃省亲/thumb-480.avif",
+              "format": "avif",
+              "bytes": 64199
+            },
+            {
+              "width": 768,
+              "height": 1372,
+              "src": "/media/08-元妃省亲/thumb-768.avif",
+              "format": "avif",
+              "bytes": 138750
+            },
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/08-元妃省亲/thumb-938.avif",
+              "format": "avif",
+              "bytes": 184597
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 858,
+              "src": "/media/08-元妃省亲/thumb-480.webp",
+              "format": "webp",
+              "bytes": 92778
+            },
+            {
+              "width": 768,
+              "height": 1372,
+              "src": "/media/08-元妃省亲/thumb-768.webp",
+              "format": "webp",
+              "bytes": 197518
+            },
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/08-元妃省亲/thumb-938.webp",
+              "format": "webp",
+              "bytes": 270234
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 858,
+              "src": "/media/08-元妃省亲/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 105852
+            },
+            {
+              "width": 768,
+              "height": 1372,
+              "src": "/media/08-元妃省亲/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 246140
+            },
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/08-元妃省亲/thumb-938.jpg",
+              "format": "jpeg",
+              "bytes": 345482
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/08-元妃省亲/detail-938.avif",
+              "format": "avif",
+              "bytes": 184597
+            }
+          ],
+          "webp": [
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/08-元妃省亲/detail-938.webp",
+              "format": "webp",
+              "bytes": 270234
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 938,
+              "height": 1676,
+              "src": "/media/08-元妃省亲/detail-938.jpg",
+              "format": "jpeg",
+              "bytes": 345482
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-09-三打白骨精",
+      "slug": "09-三打白骨精",
+      "source": "09-三打白骨精.png",
+      "sourceHash": "aa8aee9e4f234a25f6951661a5d24a0122580e49361a86ebf2ad864264ab36a9",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "四大名著叙事插画系列作品：三打白骨精",
+      "caption": "三打白骨精",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAQIDAAQF/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQIA/9oADAMBAAIQAxAAAAHzalZrpkqpUCU1sHc6GRnUhP/EAB0QAAICAgMBAAAAAAAAAAAAAAABAhESIRAiMTL/2gAIAQEAAQUCa1FWSlSllS7C+UOTKxHoci3S3Kb5TptZPi8T0s9P/8QAFxEBAAMAAAAAAAAAAAAAAAAAEAARMf/aAAgBAwEBPwF0uf/EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQIBAT8BX//EABwQAAICAgMAAAAAAAAAAAAAAAAQESEBMRIgQf/aAAgBAQAGPwKSCMUWZ5bW1apbIVmPCukv/8QAHhABAAMAAgMBAQAAAAAAAAAAAQARITFBUWGBcZH/2gAIAQEAAT8hQ6LwlwVZ0QzydxK25W7Q49S59fYNti41E0P4mHNt3EG8kE089RJ6G+o9tl/dnNQ+Idge2QaNd+4AjeEHy2Rqe2b4vbDHN/sse5P/2gAMAwEAAgADAAAAEIECdB0P/8QAGREAAwEBAQAAAAAAAAAAAAAAAAERIRBR/9oACAEDAQE/EGvOWIlYSYxj/8QAGREBAAIDAAAAAAAAAAAAAAAAAQAQETFR/9oACAECAQE/EB7WFmqCf//EACAQAQEAAgICAgMAAAAAAAAAAAERACExUUFxYbGRwdH/2gAIAQEAAT8QoQjQfJjOo1ES/L24xsQVw+jownHg78fHvEGkIl8OJl1ISBDl7xUuN9VyFpO3cwcAMvkb7ws0hyaxUrGp84hAi3EcvWqUC3mH9wQNyK69i8ZFoNyLPvE7jopqmNh48lPw4tUFpZhnUiHJcBY3gRuHpDd/vISkKbT6x64TgFMaBXOs/9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/09-三打白骨精/thumb-480.avif",
+              "format": "avif",
+              "bytes": 50319
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/09-三打白骨精/thumb-768.avif",
+              "format": "avif",
+              "bytes": 117537
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/09-三打白骨精/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 187107
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/09-三打白骨精/thumb-480.webp",
+              "format": "webp",
+              "bytes": 73738
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/09-三打白骨精/thumb-768.webp",
+              "format": "webp",
+              "bytes": 166102
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/09-三打白骨精/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 261888
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/09-三打白骨精/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 82458
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/09-三打白骨精/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 197459
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/09-三打白骨精/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 328009
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/09-三打白骨精/detail-960.avif",
+              "format": "avif",
+              "bytes": 167952
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/09-三打白骨精/detail-1024.avif",
+              "format": "avif",
+              "bytes": 187107
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/09-三打白骨精/detail-960.webp",
+              "format": "webp",
+              "bytes": 231522
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/09-三打白骨精/detail-1024.webp",
+              "format": "webp",
+              "bytes": 261888
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/09-三打白骨精/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 292768
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/09-三打白骨精/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 328009
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-10-夜奔梁山",
+      "slug": "10-夜奔梁山",
+      "source": "10-夜奔梁山.png",
+      "sourceHash": "3d69c820282566a06209ae7e13f7a00eca7bfa10030cd3ecc0f29f42f29e4c38",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "四大名著叙事插画系列作品：夜奔梁山",
+      "caption": "夜奔梁山",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAgMAAQQF/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQD/2gAMAwEAAhADEAAAAeXZCNHchRgYxmmNhNzhFjEV/8QAHhABAAMAAgIDAAAAAAAAAAAAAQACEQMhEDESMkH/2gAIAQEAAQUC/PGViM6nUfWhKsCJgT1KgljJmP2TjmMePDjqkeQpLW+U/8QAFBEBAAAAAAAAAAAAAAAAAAAAIP/aAAgBAwEBPwFf/8QAFBEBAAAAAAAAAAAAAAAAAAAAIP/aAAgBAgEBPwFf/8QAHhAAAQMEAwAAAAAAAAAAAAAAABARIQIgMVFBYZH/2gAIAQEABj8Ck2kEvZh7Z5OzaNknxJHw6PVB/8QAHRABAAICAwEBAAAAAAAAAAAAAQARITFBUWFxkf/aAAgBAQABPyHPUPPLMDqko7x0xoAK8sEY0mSSlpjSi/kEbfU5HD4aiLPuTs1EypTpL0V4gaFp+XuBRZhltrWragbUC/a/sJcVyYdnK+TCwPNz/9oADAMBAAIAAwAAABCj+/Bjn//EABgRAAMBAQAAAAAAAAAAAAAAAAABERAh/9oACAEDAQE/EMRBcG6f/8QAFxEBAQEBAAAAAAAAAAAAAAAAAAEREP/aAAgBAgEBPxDlaqa//8QAIhABAAICAgIBBQAAAAAAAAAAAQARITFBUWFxwYGRseHx/9oACAEBAAE/EAprayT+kHAtlZsYE2AXkiAMLBoXqGqAyHHRl1DZIDlH8RXTF6OIQ2N9osEPFqF9QhU8llJhZT4mJaW/WO3QNX8QrmJbMkMIEZtkjFJfouvvAIb0PlGTc5u7LghwQCiO7lINm7cNe4Rzrhk/qCviOj1Mw7GdvLU70WuTr1P/2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/10-夜奔梁山/thumb-480.avif",
+              "format": "avif",
+              "bytes": 52916
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/10-夜奔梁山/thumb-768.avif",
+              "format": "avif",
+              "bytes": 129148
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/10-夜奔梁山/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 208837
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/10-夜奔梁山/thumb-480.webp",
+              "format": "webp",
+              "bytes": 80650
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/10-夜奔梁山/thumb-768.webp",
+              "format": "webp",
+              "bytes": 193222
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/10-夜奔梁山/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 316378
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/10-夜奔梁山/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 85571
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/10-夜奔梁山/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 211656
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/10-夜奔梁山/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 359550
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/10-夜奔梁山/detail-960.avif",
+              "format": "avif",
+              "bytes": 186357
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/10-夜奔梁山/detail-1024.avif",
+              "format": "avif",
+              "bytes": 208837
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/10-夜奔梁山/detail-960.webp",
+              "format": "webp",
+              "bytes": 276398
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/10-夜奔梁山/detail-1024.webp",
+              "format": "webp",
+              "bytes": 316378
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/10-夜奔梁山/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 319149
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/10-夜奔梁山/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 359550
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

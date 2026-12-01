@@ -1,0 +1,5 @@
+collections:
+  - id: "works"
+    title: "全部作品"
+    description: "中国文学经典场景的暗调厚涂叙事插画。"
+    order: 0

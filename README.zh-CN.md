@@ -1,0 +1,27 @@
+# 四大名著叙事插画
+
+中国文学经典场景的暗调厚涂叙事插画。
+
+[English](README.md) · 中文
+
+![四大名著叙事插画作品预览](./incoming/01%20%E8%8D%89%E8%88%B9%E5%80%9F%E7%AE%AD.png)
+
+## 内容
+
+共 10 张作品。页面支持响应式图库、筛选、分批加载、灯箱浏览、键盘/触控切换和按需下载。原图保存在 `incoming/`；执行构建后由 Sharp 生成 AVIF、WebP、JPEG 缩略图与详情图。
+
+## 本地预览
+
+```bash
+pnpm install
+pnpm run build
+pnpm run preview
+```
+
+更新作品后调整 `content/images.yml`，再运行 `pnpm run ingest` 和 `pnpm run validate`。`public/media/` 与 `src/data/` 是自动生成目录，不要手工编辑。
+
+## GitHub
+
+源码仓库：[holynova/four-classics-illustrations](https://github.com/holynova/four-classics-illustrations)。本仓库只存源码与原图，不配置自动托管或作品集收录。
+
+图片作品不附带开源复用许可；引用或再发布请先取得权利人许可。
